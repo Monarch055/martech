@@ -4,6 +4,7 @@
 - **Kick Off & Guidebook PDF (37 pages):** https://drive.google.com/file/d/16TZV-M9oA6dDsUFTzwj8q5jdr-j_5j9P/view
 - **Kick Off Replay:** https://www.youtube.com/watch?v=xGZhu6Qa-Jw (`1:06:46`)
 - **Business Mentorship Replay (15 Dec):** https://www.youtube.com/live/qoyQVbIXThk (`1:08:40`)
+- **Deep-Dive Companion Notes:** [martech-101-and-meta-tech-notes.md](martech-101-and-meta-tech-notes.md) *(Martech Business 101 lecture + Meta Business Agent / Trendyol / Movida / Deliveroo technical notes)*
 - **Last Updated:** 2026-12-15 *(verified against `Martech Hackathon_Kick Off & Guidebook.pdf`, `event.1engage.ai`, Kick Off, and Business Mentorship transcripts)*
 
 ## Overview
